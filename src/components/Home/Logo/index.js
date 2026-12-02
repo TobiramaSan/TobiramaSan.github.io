@@ -1,7 +1,7 @@
 /* eslint-disable no-unused-vars */
 import { useRef } from "react";
 
-import LogoS from "../../../assets/images/logo-oa.svg";
+import LogoS from "../../../assets/images/logo-oa.png";
 import "./index.scss";
 
 const Logo = () => {

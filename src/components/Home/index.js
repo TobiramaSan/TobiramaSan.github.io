@@ -4,7 +4,7 @@ import Loader from "react-loaders";
 import { Link } from "react-router-dom";
 
 import Logo from "./Logo";
-import LogoTitle from "../../assets/images/logo-oa.svg";
+import LogoTitle from "../../assets/images/logo-oa.png";
 import AnimatedLetters from "../AnimatedLetters";
 import "./index.scss";
 import styles from "./index.scss";

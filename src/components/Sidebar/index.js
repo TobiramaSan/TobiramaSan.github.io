@@ -11,7 +11,7 @@ import {
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { Link, NavLink } from "react-router-dom";
 
-import LogoS from "../../assets/images/logo-oa.svg";
+import LogoS from "../../assets/images/logo-oa.png";
 import LogoSubtitle from "../../assets/images/Oloruntobi_logo_white.svg";
 
 const Sidebar = () => {
