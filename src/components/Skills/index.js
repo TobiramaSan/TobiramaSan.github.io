@@ -1,22 +1,22 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useState } from "react";
 
-import Loader from 'react-loaders'
+import Loader from "react-loaders";
 
-import WordCloud from './wordcloud'
-import AnimatedLetters from '../AnimatedLetters'
-import './index.scss'
+import WordCloud from "./wordcloud";
+import AnimatedLetters from "../AnimatedLetters";
+import "./index.scss";
 
 const Skills = () => {
-  const [letterClass, setLetterClass] = useState('text-animate')
+  const [letterClass, setLetterClass] = useState("text-animate");
 
-  const skillsArray = 'Skills'.split('')
+  const skillsArray = "Skills".split("");
 
   useEffect(() => {
     const timer = setTimeout(() => {
-      setLetterClass('text-animate-hover')
-    }, 2000)
-    return () => clearTimeout(timer)
-  }, [])
+      setLetterClass("text-animate-hover");
+    }, 2000);
+    return () => clearTimeout(timer);
+  }, []);
 
   return (
     <>
@@ -31,17 +31,15 @@ const Skills = () => {
             <br />
           </h1>
           <p>
-            I have a strong foundation in both development and operations, with
-            a focus on creating seamless, efficient systems. My experience
-            includes automating deployment processes, designing scalable
-            applications, and working with cloud technologies to deliver
-            reliable solutions.
+            My core strengths are backend architecture, REST and GraphQL API
+            design, asynchronous messaging, and reliable data workflows. I use
+            TypeScript, Go, Python, PostgreSQL, Redis, Kafka, and cloud
+            infrastructure to build secure, observable services.
           </p>
           <p>
-            My skill set spans across DevOps, machine learning, full-stack
-            development, and cloud infrastructure. I’m committed to staying
-            updated with the latest advancements and continually refining my
-            expertise to tackle complex challenges effectively.
+            I also work across the stack with React and Next.js, and bring
+            experience in CI/CD, testing, performance profiling, mentoring, and
+            engineering leadership.
           </p>
         </div>
 
@@ -52,7 +50,7 @@ const Skills = () => {
 
       <Loader type="pacman" />
     </>
-  )
-}
+  );
+};
 
-export default Skills
+export default Skills;

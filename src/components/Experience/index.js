@@ -1,74 +1,99 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useState } from "react";
 
-import { faBriefcase } from '@fortawesome/free-solid-svg-icons'
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import Loader from 'react-loaders'
+import { faBriefcase } from "@fortawesome/free-solid-svg-icons";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import Loader from "react-loaders";
 
-import AnimatedLetters from '../AnimatedLetters'
-import './index.scss'
+import AnimatedLetters from "../AnimatedLetters";
+import "./index.scss";
 
 const workExperience = [
   {
     id: 1,
-    company: 'Mak Design Private Limited',
-    companyUrl: 'https://www.makdesign.in/',
-    position: 'Software Development Engineer',
-    duration: 'May 2024 – Present',
-    location: 'Mumbai, Maharashtra (Remote)',
+    company: "Spurt!",
+    position: "Senior Backend Engineer",
+    duration: "June 2025 – Present",
+    location: "Lagos, Nigeria",
     achievements: [
-      'Built a real-time notification module using Django and MongoDB, secured by end-to-end encryption, ensuring timely and confidential delivery of critical alerts to end-users.',
-      'Created a framework for performance analytics loading time, click event response time for maps rendered by different libraries using JavaScript and connected it to a React frontend.'
-    ]
+      "Design and maintain a central SSO platform for four internal products and more than 50,000 active user identities.",
+      "Built Go and Kafka pipelines processing more than 200,000 financial events daily across billing and notification services with zero message loss.",
+      "Reduced API latency by 73%, from 450 ms to 120 ms, through Redis caching and BullMQ orchestration.",
+      "Introduced structured logging and AWS S3 archival, reducing production incident resolution time by 68%.",
+      "Lead cross-functional squads on REST API contracts, security standards, and performance.",
+    ],
   },
   {
     id: 2,
-    company: 'Defence Research and Development Organisation (DRDO)',
-    companyUrl: 'https://www.drdo.gov.in/drdo/',
-    position: 'Software Development Engineer',
-    duration: 'May 2023 – May 2024',
-    location: 'Gwalior, Madhya Pradesh (Hybrid)',
+    company: "Prelate",
+    position: "Senior Backend Engineer — Contract",
+    duration: "January 2026 – June 2026",
+    location: "Lagos, Nigeria",
     achievements: [
-      'Engineered a heavy-gas dispersion model (Java), with 92% predictive accuracy, enhancing hazard prediction capabilities for safety teams.',
-      'Designed and implemented a Java Swing GUI, validated through improved usability testing, to streamline and simplify end-user interactions.',
-      'Developed a 2D plotting tool in Python backed by a Flask API, enabling data visualization that improved decision-making clarity among project stakeholders.'
-    ]
+      "Led backend architecture for an AI-assisted immigration platform, reducing application processing time by 42%.",
+      "Built NestJS microservices with Microsoft PII detection, OAuth2/JWT access controls, RBAC, and AES-256 encryption.",
+      "Used Redis, PostgreSQL, and Prisma to cut database query overhead by 35%; coordinated deployments on AWS and Heroku.",
+      "Defined OpenAPI contracts and the engineering roadmap for a six-person team as client solution lead via Spurt!.",
+    ],
   },
   {
     id: 3,
-    company: 'Verified Network',
-    companyUrl: 'https://www.verified.network/',
-    position: 'DevOps Engineer — Contract',
-    duration: 'February 2023 — May 2023',
-    location: 'Switzerland (Remote)',
+    company: "Yudimy",
+    position: "Senior Backend Engineer — Contract",
+    duration: "February 2024 – March 2024",
+    location: "Lagos, Nigeria",
     achievements: [
-      'Redesigned the trading platform\'s core engine by implementing an order-matching system using IPFS Merkle DAG and IPFS pub-sub on a Node.js/Express.js server, reducing transaction times by 70% and increasing marketplace efficiency.',
-      'Achieved 90% test coverage by architecting comprehensive test suites with Chai and Mocha, ensuring robust code quality and reliability.',
-      'Engineered the CI/CD pipeline (GitHub Actions and AWS CodeDeploy) resulting in fully automated deployments and accelerating release cycles.'
-    ]
+      "Redesigned backend services as concurrent Go workers, improving request throughput by 85% in stress tests.",
+      "Built a Go WebSocket communication layer supporting more than 10,000 concurrent connections for live dashboards.",
+      "Used PostgreSQL state models, pprof, and k6 to address concurrency and performance, cutting memory use by 30% before release.",
+    ],
   },
   {
     id: 4,
-    company: 'Metarootz',
-    companyUrl: 'https://www.metarootz.io/',
-    position: 'Software Development Engineer — Contract',
-    duration: 'December 2022 — February 2023',
-    location: 'Dubai, UAE (Remote)',
+    company: "TiP",
+    position: "Senior Backend Engineer — Volunteer",
+    duration: "April 2023 – January 2025",
+    location: "Lagos, Nigeria",
     achievements: [
-      'Developed a social media platform using Node.js/Express.js, Next.js, and MongoDB, scaled it to 10,000+ active users, and integrated WebSocket-based voice/video calling to boost user engagement and interaction.'
-    ]
-  }
-]
+      "Created a schema-driven validation engine for multi-currency payments, reducing custom integration code by 60% and shortening partner onboarding from weeks to days.",
+      "Built CI/CD pipelines and test suites that raised coverage to 88%.",
+      "Wrote OpenAPI guides used by more than 15 partners and mentored eight junior contributors.",
+    ],
+  },
+  {
+    id: 5,
+    company: "Afripoint Groups",
+    position: "Fullstack Engineer — Data & Analytics",
+    duration: "December 2022 – November 2023",
+    location: "Lagos, Nigeria",
+    achievements: [
+      "Built ETL pipelines processing more than 100,000 records daily, improving analytics query speed by 40%.",
+      "Optimized database indexes and GraphQL queries, reducing network payloads by 55%.",
+      "Audited concurrency in data pipelines and achieved 99.9% uptime for ingestion services.",
+    ],
+  },
+  {
+    id: 6,
+    company: "CodeMania / Forthwith Global",
+    position: "Software Developer & Engineering Internships",
+    duration: "2020 – 2022",
+    location: "Nigeria / Netherlands",
+    achievements: [
+      "Developed REST APIs and real-time interfaces using Firebase Firestore streams for more than 5,000 active user sessions.",
+      "Contributed to code reviews and documentation, reducing pull request review time by 25% across distributed teams.",
+    ],
+  },
+];
 
 const Experience = () => {
-  const experienceArray = 'Experience'.split('')
-  const [letterClass, setLetterClass] = useState('text-animate')
+  const experienceArray = "Experience".split("");
+  const [letterClass, setLetterClass] = useState("text-animate");
 
   useEffect(() => {
     const timer = setTimeout(() => {
-      setLetterClass('text-animate-hover')
-    }, 2000)
-    return () => clearTimeout(timer)
-  }, [])
+      setLetterClass("text-animate-hover");
+    }, 2000);
+    return () => clearTimeout(timer);
+  }, []);
 
   return (
     <>
@@ -82,25 +107,26 @@ const Experience = () => {
             />
           </h1>
           <p>
-            My professional journey spans across various industries and technologies,
-            from defense systems to trading platforms and social media applications.
-            Each role has contributed to my growth as a versatile software engineer.
+            I build secure, reliable backend services for financial platforms,
+            data products, and complex workflows. My work spans architecture,
+            delivery, observability, and technical leadership.
           </p>
         </div>
 
         <div className="experience-container">
           <div className="timeline">
             {workExperience.map((job, index) => (
-              <div key={job.id} className={`timeline-item ${index % 2 === 0 ? 'left' : 'right'}`}>
+              <div
+                key={job.id}
+                className={`timeline-item ${index % 2 === 0 ? "left" : "right"}`}
+              >
                 <div className="timeline-marker">
                   <FontAwesomeIcon icon={faBriefcase} />
                 </div>
                 <div className="timeline-content">
                   <div className="job-header">
-                    <h3 className="company-name">
-                      <a href={job.companyUrl} target="_blank" rel="noreferrer">
-                        {job.company}
-                      </a>
+                    <h3 className="company-name" style={{ color: "#00ff7f" }}>
+                      {job.company}
                     </h3>
                     <h4 className="position">{job.position}</h4>
                     <div className="job-meta">
@@ -121,7 +147,7 @@ const Experience = () => {
       </div>
       <Loader type="pacman" />
     </>
-  )
-}
+  );
+};
 
-export default Experience
+export default Experience;

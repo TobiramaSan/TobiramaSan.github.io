@@ -1,5 +1,5 @@
 /* eslint-disable no-unused-vars */
-import { useEffect, useState } from 'react'
+import { useEffect, useState } from "react";
 
 import {
   faAws,
@@ -8,24 +8,24 @@ import {
   faGolang,
   faJsSquare,
   faPython,
-} from '@fortawesome/free-brands-svg-icons'
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import Loader from 'react-loaders'
+} from "@fortawesome/free-brands-svg-icons";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import Loader from "react-loaders";
 
-import AnimatedLetters from '../AnimatedLetters'
-import './index.scss'
+import AnimatedLetters from "../AnimatedLetters";
+import "./index.scss";
 
 const About = () => {
-  const aboutArray = 'About Me'.split('')
+  const aboutArray = "About Me".split("");
 
-  const [letterClass, setLetterClass] = useState('text-animate')
+  const [letterClass, setLetterClass] = useState("text-animate");
 
   useEffect(() => {
     const timer = setTimeout(() => {
-      setLetterClass('text-animate-hover')
-    }, 2000)
-    return () => clearTimeout(timer)
-  }, [])
+      setLetterClass("text-animate-hover");
+    }, 2000);
+    return () => clearTimeout(timer);
+  }, []);
 
   return (
     <>
@@ -39,17 +39,19 @@ const About = () => {
             />
           </h1>
           <p>
-            I’m a DevOps and Full Stack Engineer with over 2 years of
-            experience, specializing in automating workflows, optimizing CI/CD
-            pipelines, and deploying intelligent systems. My expertise spans
-            across DevOps, full-stack, blockchain development, and aritificial
-            intelligence, with a strong foundation in security.
+            I’m a backend-focused Fullstack Software Engineer with over five
+            years of experience building resilient, data-driven systems for
+            financial platforms. I work with Python, Node.js, and Go to design
+            secure APIs, event-driven pipelines, and high-availability services.
           </p>
           <p>
-            I’m passionate about solving real-world problems through innovative
-            technology and continuously learning to stay ahead of industry
-            trends. Whether it's streamlining infrastructure or building
-            scalable applications, I bring a holistic approach to every project.
+            I take services from architecture and API contracts through
+            deployment and production monitoring. My experience includes billing
+            and notification workflows, observability, CI/CD, and technical
+            leadership across cross-functional teams. I hold a B.Tech in
+            Statistics from the Federal University of Technology, Akure, and
+            have completed training in software engineering, Google Cloud, and
+            data analytics.
           </p>
         </div>
 
@@ -78,7 +80,7 @@ const About = () => {
       </div>
       <Loader type="pacman" />
     </>
-  )
-}
+  );
+};
 
-export default About
+export default About;

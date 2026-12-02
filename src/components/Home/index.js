@@ -1,27 +1,28 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useState } from "react";
 
-import Loader from 'react-loaders'
-import { Link } from 'react-router-dom'
+import Loader from "react-loaders";
+import { Link } from "react-router-dom";
 
-import Logo from './Logo'
-import LogoTitle from '../../assets/images/logo-s.png'
-import AnimatedLetters from '../AnimatedLetters'
-import './index.scss'
-import styles from './index.scss'
+import Logo from "./Logo";
+import LogoTitle from "../../assets/images/logo-oa.svg";
+import AnimatedLetters from "../AnimatedLetters";
+import "./index.scss";
+import styles from "./index.scss";
 
 const Home = () => {
-  const [letterClass, setLetterClass] = useState('text-animate')
+  const [letterClass, setLetterClass] = useState("text-animate");
 
-  const nameArray = 'udip'.split('')
-  const jobArray = 'Software Engineer'.split('')
-  const interestArray = 'FullStack | DevOps '.split('')
+  const nameArray = "loruntobi".split("");
+  const surnameArray = "Alademehin".split("");
+  const jobArray = "Fullstack Engineer".split("");
+  const interestArray = "Backend Systems | Fintech".split("");
 
   useEffect(() => {
     const timer = setTimeout(() => {
-      setLetterClass('text-animate-hover')
-    }, 4000)
-    return () => clearTimeout(timer)
-  }, [])
+      setLetterClass("text-animate-hover");
+    }, 4000);
+    return () => clearTimeout(timer);
+  }, []);
 
   return (
     <>
@@ -33,11 +34,17 @@ const Home = () => {
             <br />
             <span className={`${letterClass} _13`}>I</span>
             <span className={`${letterClass} _14`}>'m</span>
-            <img src={LogoTitle} alt="Sudip Banerjee" />
+            <img src={LogoTitle} alt="Oloruntobi Alademehin" />
             <AnimatedLetters
               letterClass={letterClass}
               strArray={nameArray}
               idx={15}
+            />
+            <br />
+            <AnimatedLetters
+              letterClass={letterClass}
+              strArray={surnameArray}
+              idx={22}
             />
             <br />
             <AnimatedLetters
@@ -53,8 +60,8 @@ const Home = () => {
             />
           </h1>
           <h2>
-            Streamlining Workflows | Deploying Intelligent Systems | Building
-            Scalable Applications
+            Building resilient financial systems, event-driven pipelines, and
+            high-availability APIs
           </h2>
           <Link to="/contact" className="flat-button">
             CONTACT ME
@@ -65,7 +72,7 @@ const Home = () => {
 
       <Loader type="pacman" />
     </>
-  )
-}
+  );
+};
 
-export default Home
+export default Home;

@@ -1,19 +1,18 @@
-import './index.scss'
-import { faGithub, faLinkedin } from '@fortawesome/free-brands-svg-icons'
+import "./index.scss";
 import {
   faBriefcase,
   faEnvelope,
   faHome,
   faLaptopCode,
+  faPhone,
   faScrewdriverWrench,
   faUser,
-} from '@fortawesome/free-solid-svg-icons'
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import { Link, NavLink } from 'react-router-dom'
+} from "@fortawesome/free-solid-svg-icons";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { Link, NavLink } from "react-router-dom";
 
-import codechefLogo from '../../assets/images/codechef.png'
-import LogoS from '../../assets/images/logo-s.png'
-import LogoSubtitle from '../../assets/images/Sudip_logo_white.png'
+import LogoS from "../../assets/images/logo-oa.svg";
+import LogoSubtitle from "../../assets/images/Oloruntobi_logo_white.svg";
 
 const Sidebar = () => {
   return (
@@ -21,7 +20,7 @@ const Sidebar = () => {
       <div className="nav-bar">
         <Link className="logo" to="/">
           <img src={LogoS} alt="Logo" />
-          <img className="sub-logo" src={LogoSubtitle} alt="sudip" />
+          <img className="sub-logo" src={LogoSubtitle} alt="Oloruntobi" />
         </Link>
         <nav>
           <NavLink exact="true" activeclassname="active" to="/">
@@ -66,35 +65,21 @@ const Sidebar = () => {
         <ul>
           <li>
             <a
-              href="https://www.linkedin.com/in/banerjee-sudip/"
-              target="_blank"
-              rel="noreferrer"
+              href="mailto:oloruntobialademehin@gmail.com"
+              aria-label="Email Oloruntobi"
             >
-              <FontAwesomeIcon icon={faLinkedin} color="#b9b9b9" />
+              <FontAwesomeIcon icon={faEnvelope} color="#b9b9b9" />
             </a>
           </li>
           <li>
-            <a
-              href="https://github.com/metal-oopa"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <FontAwesomeIcon icon={faGithub} color="#b9b9b9" />
-            </a>
-          </li>
-          <li>
-            <a
-              href="https://www.codechef.com/users/metal_oopa"
-              target="_blank"
-              rel="noreferrer"
-            >
-              <img src={codechefLogo} width="24" alt="Codechef" />
+            <a href="tel:+2348149767145" aria-label="Call Oloruntobi">
+              <FontAwesomeIcon icon={faPhone} color="#b9b9b9" />
             </a>
           </li>
         </ul>
       </div>
     </>
-  )
-}
+  );
+};
 
-export default Sidebar
+export default Sidebar;
