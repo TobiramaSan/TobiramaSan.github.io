@@ -16,16 +16,16 @@ const projects = [
     id: 1,
     title: "Low-Latency Financial State Synchronization System",
     description:
-      "Built a high-frequency state synchronization engine using Go and WebSockets, maintaining 99.9% client UI consistency during heavy data ingestion.",
+      "Built a high-frequency state synchronization engine with Go and WebSockets that kept client interfaces 99.9% consistent during heavy data ingestion.",
     technologies: ["Go", "WebSockets", "Redis", "PostgreSQL", "Docker"],
-    category: "Financial Systems",
+    category: "Real-Time Systems",
     status: "Completed",
     year: "2024",
     company: "Lead Developer · Lagos, Nigeria",
     features: [
-      "99.9% client UI consistency under heavy ingestion",
+      "Real-time UI updates with 99.9% client consistency",
       "Client-side caching and session integrity controls",
-      "Synchronization across distributed nodes",
+      "State synchronization across distributed nodes",
     ],
     images: [],
     githubUrl: null,
@@ -36,16 +36,16 @@ const projects = [
     id: 2,
     title: "Real-Time Market Data Pipeline Engine",
     description:
-      "Engineered a high-throughput data reconciliation engine using gRPC streams and delta updates to process order book changes.",
+      "Engineered a high-throughput data reconciliation engine using gRPC streams and delta updates, powering React dashboards that stay responsive during traffic spikes.",
     technologies: ["TypeScript", "Node.js", "gRPC", "Apache Kafka", "React"],
-    category: "Data Engineering",
+    category: "Fullstack & Data",
     status: "Completed",
     year: "2023",
     company: "Systems Engineer · Rotterdam, Netherlands",
     features: [
-      "gRPC streams and delta updates for order book changes",
-      "Diff compression and structural sharing",
-      "Responsive dashboards during market volatility",
+      "gRPC streaming with delta updates for order book changes",
+      "Diff compression and structural sharing to eliminate rendering lag",
+      "Responsive React dashboards during volatility spikes",
     ],
     images: [],
     githubUrl: null,
@@ -56,15 +56,15 @@ const projects = [
     id: 3,
     title: "Immutable Build & Deployment Verification System",
     description:
-      "Designed an automated CI/CD security pipeline with content-addressed builds and cryptographic manifest signing for financial compliance.",
+      "Designed an automated CI/CD pipeline with content-addressed builds and cryptographic manifest signing, making every release verifiable and audit-ready.",
     technologies: ["GitHub Actions", "AWS S3", "CloudFront", "Docker", "Shell"],
-    category: "DevOps",
+    category: "DevOps & Cloud",
     status: "Completed",
     year: "2022–2023",
     company: "DevOps / Infrastructure Engineer · Amsterdam, Netherlands",
     features: [
-      "Content-addressed builds and signed manifests",
-      "Global distribution caching strategies",
+      "Content-addressed builds and signed release manifests",
+      "Global CDN caching with AWS S3 and CloudFront",
       "High availability during traffic surges",
     ],
     images: [],
@@ -110,9 +110,9 @@ const Projects = () => {
             />
           </h1>
           <p>
-            Selected engineering projects in financial systems, data pipelines,
-            and secure deployment. Each focuses on reliability, performance, and
-            data integrity.
+            Selected projects spanning real-time systems, fullstack data
+            products, and cloud infrastructure, each built with a focus on
+            performance, reliability, and a smooth user experience.
           </p>
 
           {/* Category Filter */}

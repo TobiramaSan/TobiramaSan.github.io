@@ -39,19 +39,21 @@ const About = () => {
             />
           </h1>
           <p>
-            I’m a backend-focused Fullstack Software Engineer with over five
-            years of experience building resilient, data-driven systems for
-            financial platforms. I work with Python, Node.js, and Go to design
-            secure APIs, event-driven pipelines, and high-availability services.
+            I’m a Fullstack Software Engineer with more than five years of
+            experience building scalable, reliable web products end to end. I
+            work across the stack with TypeScript, React, Next.js, Node.js, Go,
+            and Python, delivering everything from responsive user interfaces
+            and real-time features to secure APIs and cloud-native services.
           </p>
           <p>
-            I take services from architecture and API contracts through
-            deployment and production monitoring. My experience includes billing
-            and notification workflows, observability, CI/CD, and technical
-            leadership across cross-functional teams. I hold a B.Tech in
+            I’ve built identity and single sign-on platforms, an AI-assisted
+            immigration product, live monitoring and analytics dashboards, and
+            payment integrations. I own features from architecture and API
+            design through deployment and production monitoring, and I lead and
+            mentor engineers in cross-functional Agile teams. I hold a B.Tech in
             Statistics from the Federal University of Technology, Akure, and
-            have completed training in software engineering, Google Cloud, and
-            data analytics.
+            have completed further training in software engineering (Harvard
+            CS50), Google Cloud, and data analytics.
           </p>
         </div>
 

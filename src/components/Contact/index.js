@@ -130,8 +130,8 @@ const Contact = () => {
             />
           </h1>
           <p>
-            I’m open to backend, fullstack, and engineering leadership
-            opportunities. Email me at{" "}
+            I’m open to fullstack engineering, backend, and technical
+            leadership roles, including contract engagements. Email me at{" "}
             <a href="mailto:oloruntobialademehin@gmail.com">
               oloruntobialademehin@gmail.com
             </a>{" "}

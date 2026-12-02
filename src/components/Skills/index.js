@@ -31,15 +31,17 @@ const Skills = () => {
             <br />
           </h1>
           <p>
-            My core strengths are backend architecture, REST and GraphQL API
-            design, asynchronous messaging, and reliable data workflows. I use
-            TypeScript, Go, Python, PostgreSQL, Redis, Kafka, and cloud
-            infrastructure to build secure, observable services.
+            I build complete web products, from responsive React and Next.js
+            interfaces to well-designed REST and GraphQL APIs, event-driven
+            services, and the data layers behind them. My core languages are
+            TypeScript, JavaScript, Go, and Python, backed by PostgreSQL, Redis,
+            and Apache Kafka.
           </p>
           <p>
-            I also work across the stack with React and Next.js, and bring
-            experience in CI/CD, testing, performance profiling, mentoring, and
-            engineering leadership.
+            On the infrastructure side, I work with Docker, Kubernetes, AWS,
+            GCP, and GitHub Actions, with a strong focus on testing, security,
+            performance, and observability. I also bring experience in technical
+            leadership, mentoring, and Agile delivery.
           </p>
         </div>
 

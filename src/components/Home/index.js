@@ -15,7 +15,7 @@ const Home = () => {
   const nameArray = "loruntobi".split("");
   const surnameArray = "Alademehin".split("");
   const jobArray = "Fullstack Engineer".split("");
-  const interestArray = "Backend Systems | Fintech".split("");
+  const interestArray = "Web Apps | APIs | Cloud".split("");
 
   useEffect(() => {
     const timer = setTimeout(() => {
@@ -60,8 +60,8 @@ const Home = () => {
             />
           </h1>
           <h2>
-            Building resilient financial systems, event-driven pipelines, and
-            high-availability APIs
+            Building scalable web products end to end, from intuitive interfaces
+            to secure APIs and cloud infrastructure
           </h2>
           <Link to="/contact" className="flat-button">
             CONTACT ME

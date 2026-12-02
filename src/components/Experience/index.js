@@ -15,11 +15,11 @@ const workExperience = [
     duration: "June 2025 – Present",
     location: "Lagos, Nigeria",
     achievements: [
-      "Design and maintain a central SSO platform for four internal products and more than 50,000 active user identities.",
-      "Built Go and Kafka pipelines processing more than 200,000 financial events daily across billing and notification services with zero message loss.",
-      "Reduced API latency by 73%, from 450 ms to 120 ms, through Redis caching and BullMQ orchestration.",
-      "Introduced structured logging and AWS S3 archival, reducing production incident resolution time by 68%.",
-      "Lead cross-functional squads on REST API contracts, security standards, and performance.",
+      "Lead the design and maintenance of a central single sign-on (SSO) platform built with TypeScript, Node.js, and Express, unifying authentication across four internal products and more than 50,000 active users.",
+      "Architect fault-tolerant, event-driven pipelines with Go and Apache Kafka that process more than 200,000 events daily across billing and notification services with zero message loss.",
+      "Reduced API latency by 73% (450 ms to 120 ms) with Redis caching and BullMQ job orchestration, keeping response times under 200 ms at peak load.",
+      "Built a centralized observability framework with structured logging (Pino) and automated archival to AWS S3, cutting mean time to resolution for production incidents by 68%.",
+      "Lead cross-functional Agile squads in defining REST API contracts and engineering standards, ensuring every microservice meets internal security and performance benchmarks.",
     ],
   },
   {
@@ -29,10 +29,11 @@ const workExperience = [
     duration: "January 2026 – June 2026",
     location: "Lagos, Nigeria",
     achievements: [
-      "Led backend architecture for an AI-assisted immigration platform, reducing application processing time by 42%.",
-      "Built NestJS microservices with Microsoft PII detection, OAuth2/JWT access controls, RBAC, and AES-256 encryption.",
-      "Used Redis, PostgreSQL, and Prisma to cut database query overhead by 35%; coordinated deployments on AWS and Heroku.",
-      "Defined OpenAPI contracts and the engineering roadmap for a six-person team as client solution lead via Spurt!.",
+      "Led the technical architecture of an AI-assisted immigration platform built with Node.js and TypeScript, reducing end-to-end application processing time by 42% across multi-step user workflows.",
+      "Designed decoupled NestJS microservices that use Microsoft PII detection to redact sensitive applicant data automatically, supporting GDPR and NDPR compliance.",
+      "Secured the platform with OAuth2/JWT authentication, role-based access control (RBAC), and AES-256 encryption.",
+      "Implemented caching and session management with Redis, PostgreSQL, and Prisma, reducing database query overhead by 35%, and managed containerized deployments on AWS and Heroku.",
+      "Served as client solution lead through Spurt!, defining OpenAPI contracts and the engineering roadmap for a six-person development team.",
     ],
   },
   {
@@ -42,9 +43,10 @@ const workExperience = [
     duration: "February 2024 – March 2024",
     location: "Lagos, Nigeria",
     achievements: [
-      "Redesigned backend services as concurrent Go workers, improving request throughput by 85% in stress tests.",
-      "Built a Go WebSocket communication layer supporting more than 10,000 concurrent connections for live dashboards.",
-      "Used PostgreSQL state models, pprof, and k6 to address concurrency and performance, cutting memory use by 30% before release.",
+      "Re-architected core backend services as concurrent Go workers, increasing request throughput by 85% under stress testing.",
+      "Built a real-time WebSocket layer in Go using a hub-and-spoke model, supporting more than 10,000 concurrent connections for live monitoring dashboards.",
+      "Modeled application state as strictly typed finite state machines in PostgreSQL, eliminating race conditions and state synchronization errors.",
+      "Introduced pprof profiling and k6 load testing to identify CPU bottlenecks, reducing memory usage by 30% before release.",
     ],
   },
   {
@@ -54,9 +56,10 @@ const workExperience = [
     duration: "April 2023 – January 2025",
     location: "Lagos, Nigeria",
     achievements: [
-      "Created a schema-driven validation engine for multi-currency payments, reducing custom integration code by 60% and shortening partner onboarding from weeks to days.",
-      "Built CI/CD pipelines and test suites that raised coverage to 88%.",
-      "Wrote OpenAPI guides used by more than 15 partners and mentored eight junior contributors.",
+      "Built a schema-driven Node.js validation engine for multi-currency payment integrations, reducing custom integration code by 60% and shortening partner onboarding from weeks to days.",
+      "Set up GitHub Actions CI/CD pipelines with unit and integration test suites, raising test coverage to 88% and ensuring reproducible builds.",
+      "Wrote OpenAPI documentation and integration guides that enabled more than 15 external partners to integrate without dedicated developer support.",
+      "Mentored eight junior contributors on TypeScript standards, code review practices, and debugging.",
     ],
   },
   {
@@ -66,9 +69,9 @@ const workExperience = [
     duration: "December 2022 – November 2023",
     location: "Lagos, Nigeria",
     achievements: [
-      "Built ETL pipelines processing more than 100,000 records daily, improving analytics query speed by 40%.",
-      "Optimized database indexes and GraphQL queries, reducing network payloads by 55%.",
-      "Audited concurrency in data pipelines and achieved 99.9% uptime for ingestion services.",
+      "Delivered analytics dashboards with Next.js and React, backed by automated ETL pipelines that process more than 100,000 records daily and improved query performance by 40%.",
+      "Optimized database indexes and GraphQL schemas, reducing network payloads by 55% and eliminating over-fetching across analytics views.",
+      "Resolved concurrency race conditions in data ingestion services, achieving 99.9% uptime.",
     ],
   },
   {
@@ -78,8 +81,8 @@ const workExperience = [
     duration: "2020 – 2022",
     location: "Nigeria / Netherlands",
     achievements: [
-      "Developed REST APIs and real-time interfaces using Firebase Firestore streams for more than 5,000 active user sessions.",
-      "Contributed to code reviews and documentation, reducing pull request review time by 25% across distributed teams.",
+      "Developed REST APIs and real-time user interface features powered by Firebase Firestore, supporting more than 5,000 active user sessions.",
+      "Took part in code reviews and documentation, helping reduce pull request turnaround by 25% across distributed teams.",
     ],
   },
 ];
@@ -107,9 +110,10 @@ const Experience = () => {
             />
           </h1>
           <p>
-            I build secure, reliable backend services for financial platforms,
-            data products, and complex workflows. My work spans architecture,
-            delivery, observability, and technical leadership.
+            I’ve built and shipped products across identity and access,
+            AI-assisted workflows, real-time dashboards, data analytics, and
+            payments. My work spans architecture, frontend and backend delivery,
+            performance, observability, and technical leadership.
           </p>
         </div>
 
