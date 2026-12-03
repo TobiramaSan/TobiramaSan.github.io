@@ -52,12 +52,16 @@ const Contact = () => {
     firstName =
       firstName.charAt(0).toUpperCase() + firstName.slice(1).toLowerCase();
 
+    // Keys must match the placeholders in the EmailJS template.
     const templateParams = {
+      to_name: "Oloruntobi",
+      from_name: fullName,
       firstname: firstName,
       name: fullName,
       subject: subject,
       message: message,
       email: email,
+      reply_to: email,
     };
 
     emailjs
